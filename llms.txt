@@ -1,0 +1,41 @@
+# CI/CD・監視・分析資格クイズ
+
+> 「CI/CD・監視・分析資格クイズ」は、全900問を収録したブラウザで遊べる無料のクイズサイトです。会員登録やアプリのインストールは不要で、スマートフォン・パソコンのどちらからでもすぐに挑戦できます。Jenkins Certified Engineer、Prometheus Certified Associate、Grafana Certified Professional、Elastic Certified Engineer、Elastic Certified Analystの対策クイズ。各カテゴリ180問から50問ランダム出題。
+
+- 収録問題数: 900問
+- 形式: 選択式クイズ（ブラウザで動作・無料・登録不要）
+
+## ページ
+
+- [CI/CD・監視・分析資格クイズ](https://jenkins-certified-quiz.vercel.app/): Jenkins Certified Engineer、Prometheus Certified Associate、Grafana Certified Professional、Elastic Certified Engineer、Elastic Certified Analystの対策クイズ。各カテゴリ180問から50問ランダム出題。
+
+## 例題
+
+- Q. 【001】Kibanaでデータを探索する代表的画面はどれですか？（観点2）
+  - 選択肢: Discover / Jenkinsfile / Alertmanager / Node Exporter
+  - 正解: Discover（Discoverでログやドキュメントを検索・確認できます。）
+- Q. 【040】分析でノイズを減らすため最初に行うとよい操作はどれですか？（観点5）
+  - 選択肢: フィルタで対象を絞る / 全インデックスを削除する / 時刻条件を外す / レプリカをゼロにする
+  - 正解: フィルタで対象を絞る（条件を絞ることで異常箇所や傾向を見つけやすくなります。）
+- Q. 【079】Kibanaで保存済み可視化をまとめる画面はどれですか？（観点9）
+  - 選択肢: Dashboard / Index template only / Pipeline library / Node exporter
+  - 正解: Dashboard（DashboardにLensやMapsなどのパネルを配置します。）
+- Q. 【118】ダッシュボードで期間を切り替える共通UIはどれですか？（観点13）
+  - 選択肢: Time picker / Shard allocator / Build queue / Service monitor only
+  - 正解: Time picker（Time pickerで表示対象期間を変更します。）
+- Q. 【157】KQLは主に何のために使いますか？（観点17）
+  - 選択肢: Kibanaでの検索・フィルタ / Jenkins Agent管理 / Alertmanager設定 / PromQLの置換のみ
+  - 正解: Kibanaでの検索・フィルタ（KQLはKibana Query Languageの略です。）
+
+## よくある質問
+
+- 「CI/CD・監視・分析資格クイズ」は無料で使えますか？
+  - はい。すべての問題を無料で解けます。会員登録やアプリのインストールも必要ありません。
+- 問題は何問ありますか？
+  - 全900問を収録しています（5つの問題セット）。
+- スマートフォンでも解けますか？
+  - はい。スマートフォン・タブレット・パソコンのブラウザに対応しています。
+
+最終更新: 2026-12-05
+
+<!-- aio-generated -->
